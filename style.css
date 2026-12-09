@@ -351,6 +351,10 @@
 .cards-all .card:hover .service-icon {
     transform: scale(1.12);
 }
+.color{
+    background-color: #17005b;
+    color: white;
+}
 /* 
 provider */
 .providers-section {
@@ -378,10 +382,10 @@ provider */
     transition: 0.3s ease;
 }
 
-.provider-card:hover {
+/* .provider-card:hover {
     transform: translateY(-6px);
     box-shadow: 0 8px 20px rgba(0,0,0,0.08);
-}
+} */
 
 .provider-status {
     background: #e5f4e8;
@@ -413,9 +417,27 @@ provider */
    
     
 }
-.provider-card {
-    height: 100%;
-}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -423,32 +445,52 @@ provider */
 
 
 
+/* 
+.provider-card {
+    border: 1px solid #e5e9e6;
+    border-radius: 12px;
+    overflow: hidden;
+    background: white;
+} */
 
 
 
-
-
-
-
-
-
-
-
-
-/* PROVIDER PROFILES */
-
-.provider-profiles {
-    background-color: #f3f8f4;
+.provider-card {
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #e5e9e6;
+    background: white;
 }
 
+.provider-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
 
-.profile-card:hover {
+.para {
+    padding: 10px;
+} 
+
+.provider-card h4 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.provider-card p {
+    margin-bottom: 7px;
+}
+.para p{
+    line-height: 0.9;
+}
+
+/* .profile-card:hover {
     transform: translateY(-6px);
     box-shadow: 0 10px 25px rgba(15, 42, 74, 0.10);
     border-color: #228806;
-}
+} */
 
-.profile-top {
+/* .profile-top {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -503,30 +545,396 @@ provider */
     border-radius: 15px;
     border: 1px solid #e3ebe5;
     transition: 0.3s ease;
-}
+} */
 
-.profile-card:hover {
+/* .profile-card:hover {
     transform: translateY(-5px);
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+} */
+
+/* profile */
+
+
+/* .health-profile {
+    background: #edf6ef;
+}
+
+.health-wrapper {
+    background: #f8fcf8;
+    padding: 30px;
+    border: 1px solid #dcebe0;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(30, 70, 40, 0.08);
+}
+
+.health-nav {
+    background: white;
+    padding: 15px 25px;
+    border-radius: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.health-nav h4 {
+    margin: 0;
+    font-weight: 800;
+    color: #173e2c;
+}
+
+.health-nav h4 span {
+    color: #259653;
+}
+
+.health-links {
+    display: flex;
+    gap: 22px;
+}
+
+.health-links a {
+    text-decoration: none;
+    color: #263d30;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.contact-btn,
+.book-btn {
+    background: #245b40;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+.doctor-intro {
+    background: #285c43;
+    color: white;
+    padding: 35px;
+    border-radius: 22px;
+    min-height: 280px;
+}
+
+.doctor-intro span {
+    font-size: 12px;
+    color: #c7e6d0;
+}
+
+.doctor-intro h1 {
+    font-size: 38px;
+    font-weight: 800;
+    margin: 25px 0;
+}
+
+.doctor-intro p {
+    line-height: 1.8;
+    color: #e0eee4;
+}
+
+.appointment-card {
+    background: white;
+    border: 1px solid #d8e8dc;
+    border-radius: 18px;
+    padding: 22px;
+    display: flex;
+    gap: 18px;
+    align-items: center;
+}
+
+.calendar-icon {
+    font-size: 40px;
+}
+
+.appointment-card h5 {
+    color: #234d36;
+    font-weight: 700;
+}
+
+.appointment-card p {
+    font-size: 13px;
+    color: #69766d;
+}
+
+.book-btn {
+    font-size: 12px;
+    padding: 10px 15px;
+}
+
+.small-health-card {
+    background: white;
+    border: 1px solid #dce9df;
+    border-radius: 15px;
+    padding: 20px;
+    height: 100%;
+}
+
+.small-health-card span {
+    float: right;
+    background: #dcefe1;
+    padding: 7px 10px;
+    border-radius: 50%;
+}
+
+.small-health-card h6 {
+    margin-top: 25px;
+    font-weight: 700;
+    color: #285c43;
+}
+
+.small-health-card p {
+    font-size: 12px;
+    color: #718075;
+}
+
+.doctor-image-box {
+    height: 480px;
+    position: relative;
+    border-radius: 22px;
+    overflow: hidden;
+    background: #b9d2bd;
+}
+
+.doctor-image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.doctor-image-text {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px;
+    color: white;
+    background: linear-gradient(transparent, rgba(15, 50, 30, 0.85));
+}
+
+.doctor-image-text h2 {
+    font-size: 32px;
+    font-weight: 800;
+}
+
+.review-card {
+    background: #285c43;
+    color: white;
+    padding: 20px;
+    border-radius: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.review-card p {
+    margin: 0;
+    font-size: 13px;
+    color: #d6e8db;
+}
+
+.review-stars {
+    color: #f4d36a;
+    white-space: nowrap;
+}
+
+.trust-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.trust-section h3 {
+    color: #204a32;
+    font-weight: 800;
+}
+
+.trust-items {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    font-size: 13px;
+}
+
+.trust-items span {
+    color: #315c40;
+}
+
+.health-services h2 {
+    color: #204a32;
+    font-weight: 800;
+    text-align: center;
+}
+
+.health-service-box {
+    background: white;
+    border: 1px solid #dfebe1;
+    padding: 25px;
+    border-radius: 16px;
+    height: 100%;
+}
+
+.health-service-box span {
+    font-size: 30px;
+}
+
+.health-service-box h5 {
+    margin-top: 15px;
+    color: #285c43;
+    font-weight: 700;
+}
+
+.health-service-box p {
+    font-size: 13px;
+    color: #718075;
+}
+*/
+
+
+
+.doctor-profile {
+   margin: auto;
 }
 
 
-
-.provider-profiles .row > div {
-    width: 50%;
-    flex: 0 0 50%;
+.doctor-profile {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 18px;
+    padding: 20px;
+        max-width: 1100px;
+ 
 }
 
+.doctor-image {
+    width: 40%;
+    flex-shrink: 0;
+}
+
+.doctor-image img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 15px;
+    display: block;
+}
+
+.doctor-content {
+    width: 60%;
+}
+
+.doctor-content h2 {
+    margin-top: 20px;
+}
+
+.doctor-content h5 {
+    color: #287653;
+}
+
+.doctor-content p {
+    margin-bottom: 12px;
+} 
+
+
+
+.doctor-profile {
+    transition: all 0.4s ease;
+}
+
+.doctor-profile:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.doctor-image img {
+    transition: transform 0.5s ease;
+}
+
+.doctor-image img:hover {
+    transform: scale(1.04);
+}
+
+.doctor-content .btn-solid {
+    transition: all 0.3s ease;
+}
+
+.doctor-content .btn-solid:hover {
+    background-color: #287653;
+    transform: translateY(-3px);
+}
 @media (max-width: 767px) {
-    .provider-profiles .row > div {
+    .doctor-profile {
+        flex-direction: column;
+    }
+
+    .doctor-image,
+    .doctor-content {
         width: 100%;
-        flex: 0 0 100%;
+    }
+
+    .doctor-image img {
+        height: 250px;
     }
 }
 
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+
+    .health-wrapper {
+        padding: 15px;
+    }
+
+    .health-links {
+        gap: 10px;
+    }
+
+    .doctor-intro h1 {
+        font-size: 29px;
+    }
+
+    .doctor-image-box {
+        height: 350px;
+    }
+
+    .trust-items {
+        grid-template-columns: 1fr;
+    }
+
+}
 
 /* footer */
 .footer {

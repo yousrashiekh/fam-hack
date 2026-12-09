@@ -8,7 +8,7 @@ body {
     display: flex;
     flex-direction: column;
 }
-
+/* -------------------navbar */
 .navbar {
     background-color: #FFFFFF;
     padding: 12px 25px;
@@ -228,6 +228,7 @@ body {
     }
 }
 
+
 /* MOBILE RESPONSIVE */
 
 @media (max-width: 576px) {
@@ -258,17 +259,6 @@ body {
     }
 }
 
-/* FEATURES */
-
-/* .hero-section h6 {
-    color: #1E7A3E;
-    font-weight: 700;
-    font-size: 15px;
-}
-
-.hero-section small {
-    color: #69736D;
-} */
  .hero-features {
     display: flex;
     align-items: center;
@@ -1434,9 +1424,7 @@ column-gap:30px;
     }
 }
 
-/* FOOTER */
-
-}
+/* ------------------------------------FOOTER */
 
 .footer h5 {
     font-weight: 700;

@@ -4,153 +4,220 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Document</title>
+
+    <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+
+    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
         integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
         crossorigin="anonymous" referrerpolicy="no-referrer">
-    <link rel="stylesheet" href="style.css">
 
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <!---------------------- navbar -->
+
+    <!---==============================================NAVBAR-->
 
     <div class="container">
+
         <nav class="navbar sm:navbar-expand bg-1 fg-2">
+
             <div class="container-fluid">
+
+                <!-- Logo -->
                 <a class="navbar-brand" href="index.html">
                     <img src="./images/image1.png" alt="SahulatPak Logo" class="navbar-logo">
-                </a> <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer"
+                </a>
+
+                <!-- Navbar Toggle Button -->
+                <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer"
                     data-bs-target="#navbarNav" aria-controls="navbarNav" aria-label="Toggle navigation">
+
                     <span class="navbar-toggler-icon" aria-hidden="true"></span>
                 </button>
 
-
+                <!-- Navigation Drawer -->
                 <dialog class="drawer drawer-end" id="navbarNav" aria-labelledby="navbarNavLabel">
+
                     <div class="drawer-header">
-                        <h5 class="drawer-title" id="navbarNavLabel">Menu</h5>
-                        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+
+                        <h5 class="drawer-title" id="navbarNavLabel">
+                            Menu
+                        </h5>
+
+                        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close">
+                        </button>
+
                     </div>
+
                     <div class="drawer-body">
+
                         <ul class="navbar-nav">
+
                             <li class="nav-item">
-                                <a class="nav-link active" aria-current="page" href="#">Home</a>
+                                <a class="nav-link active" aria-current="page" href="#">
+                                    Home
+                                </a>
                             </li>
+
                             <li class="nav-item">
-                                <a class="nav-link" href="#services">Services</a>
+                                <a class="nav-link" href="#services">
+                                    Services
+                                </a>
                             </li>
+
                             <li class="nav-item">
-                                <a class="nav-link" href="#providers">Providers</a>
+                                <a class="nav-link" href="#providers">
+                                    Providers
+                                </a>
                             </li>
+
                             <li class="nav-item">
-                                <a class="nav-link" href="#profile">Profile</a>
+                                <a class="nav-link" href="#profile">
+                                    Profile
+                                </a>
                             </li>
+
                             <li class="nav-item">
-                                <a class="nav-link" href="#booking">Booking form</a>
+                                <a class="nav-link" href="#booking">
+                                    Booking form
+                                </a>
                             </li>
+
                             <li class="nav-item">
-                                <a class="nav-link" href="#My Bookings">My Bookings</a>
+                                <a class="nav-link" href="#My Bookings">
+                                    My Bookings
+                                </a>
                             </li>
 
                         </ul>
+
                     </div>
                 </dialog>
+
+                <!-- Login Button -->
                 <a href="login.html" class="login-btn">
                     <i class="bi bi-person-fill"></i>
                     Login
                 </a>
+
             </div>
         </nav>
+
     </div>
-<!-- HERO SECTION -->
-<section class="hero-section">
-    <div class="container">
-        <div class="row align-items-center g-5">
 
-            <!-- LEFT CONTENT -->
-            <div class="col-lg-7">
 
-                <span class="hero-tag">
-                    ✦ YOUR HOME, OUR PRIORITY
-                </span>
+    <!---==============================================HERO SECTION-->
 
-                <h1 class="hero-title mt-4">
-                    Reliable Home Services,
-                    <span>Just a Click Away!</span>
-                </h1>
+    <section class="hero-section">
 
-                <p class="hero-text">
-                    Make your home a better place with trusted
-                    professionals.<br>
-                    Easy booking, quality service
-                    and complete peace of mind.
-                </p>
+        <div class="container">
 
-                <!-- SEARCH BAR -->
-                <form action="providers.html" class="hero-search">
+            <div class="row align-items-center g-5">
 
-                    <span class="search-icon">⌕</span>
+                <!-- LEFT CONTENT -->
+                <div class="col-lg-7">
 
-                    <input type="search" class="form-control" placeholder="What service do you need?">
+                    <span class="hero-tag">
+                        ✦ YOUR HOME, OUR PRIORITY
+                    </span>
 
-                    <button type="submit" class="btn search-btn">
-                        Find Services →
-                    </button>
+                    <h1 class="hero-title mt-4">
+                        Reliable Home Services,
+                        <span>Just a Click Away!</span>
+                    </h1>
 
-                </form>
+                    <p class="hero-text">
+                        Make your home a better place with trusted
+                        professionals.<br>
+                        Easy booking, quality service
+                        and complete peace of mind.
+                    </p>
 
-                <!-- FEATURES SECTION -->
-                <div class="hero-features">
+                    <!-- SEARCH BAR -->
+                    <form action="providers.html" class="hero-search">
 
-                    <div class="feature-item">
-                        <div class="feature-icon">✓</div>
-                        <div>
-                            <h6>Trusted</h6>
-                            <p>Experts</p>
+                        <span class="search-icon">⌕</span>
+
+                        <input type="search" class="form-control" placeholder="What service do you need?">
+
+                        <button type="submit" class="btn search-btn">
+                            Find Services →
+                        </button>
+
+                    </form>
+
+                    <!-- FEATURES SECTION -->
+                    <div class="hero-features">
+
+                        <div class="feature-item">
+
+                            <div class="feature-icon">✓</div>
+
+                            <div>
+                                <h6>Trusted</h6>
+                                <p>Experts</p>
+                            </div>
+
                         </div>
-                    </div>
 
-                    <div class="feature-divider"></div>
+                        <div class="feature-divider"></div>
 
-                    <div class="feature-item">
-                        <div class="feature-icon lightning">⚡</div>
-                        <div>
-                            <h6>Fast & Easy</h6>
-                            <p>Booking</p>
+                        <div class="feature-item">
+
+                            <div class="feature-icon lightning">⚡</div>
+
+                            <div>
+                                <h6>Fast & Easy</h6>
+                                <p>Booking</p>
+                            </div>
+
                         </div>
-                    </div>
 
-                    <div class="feature-divider"></div>
+                        <div class="feature-divider"></div>
 
-                    <div class="feature-item">
-                        <div class="feature-icon">♧</div>
-                        <div>
-                            <h6>24/7</h6>
-                            <p>Support</p>
+                        <div class="feature-item">
+
+                            <div class="feature-icon">♧</div>
+
+                            <div>
+                                <h6>24/7</h6>
+                                <p>Support</p>
+                            </div>
+
                         </div>
+
                     </div>
 
                 </div>
 
-            </div>
 
-            <!-- RIGHT IMAGE -->
-            <div class="col-lg-5">
+                <!-- RIGHT IMAGE -->
+                <div class="col-lg-5">
 
-                <div class="hero-image-box">
+                    <div class="hero-image-box">
 
-                    <img src="./images/hero-sec/image.png" class="img-fluid hero-img" alt="Home service professional">
+                        <img src="./images/hero-sec/image.png" class="img-fluid hero-img"
+                            alt="Home service professional">
 
-                    <!-- FLOATING CARD -->
-                    <div class="trust-card">
-                        <span class="trust-icon">✓</span>
+                        <!-- FLOATING CARD -->
+                        <div class="trust-card">
 
-                        <div>
-                            <h6>Trusted Professionals</h6>
-                            <small>Services you can rely on</small>
+                            <span class="trust-icon">✓</span>
+
+                            <div>
+                                <h6>Trusted Professionals</h6>
+                                <small>Services you can rely on</small>
+                            </div>
+
                         </div>
+
                     </div>
 
                 </div>
@@ -158,11 +225,8 @@
             </div>
 
         </div>
-    </div>
-</section>
 
-
-
+    </section>
     <section class="services-heading text-center py-5">
 
         <span class="services-tag" id="services">
@@ -182,106 +246,148 @@
     </section>
 
 
-    <!-------------------- Cards -->
-    <div class="row g-4 cards-all">
+    <!---==============================================SERVICES HEADING->
 
+    <section class="services-heading text-center py-5">
 
+        <span class="services-tag" id="services">
+            ✦ OUR SERVICES
+        </span>
 
+        <br>
+        <br>
 
+        <h2 class="services-title mt-3">
+            What Do You Need <span>Today?</span>
+        </h2>
 
-
-        <!-- CARD 1 -->
-
-        <section class="card" style="max-width: 320px">
-            <img src="images/landing-cards/image1.png" class="card-img-top" alt="Home Services">
-            <div class="card-body">
-                <h4 class="card-title">Home Service</h4>
-                <p class="card-text">Find trusted professionals for cleaning, plumbing,
-                    electrical work and home maintenance.</p>
-                <a href="#" class="btn-solid color">Explore Services</a>
-            </div>
-        </section>
-
-
-
-
-        <!-- CARD 2 -->
-
-        <section class="card" style="max-width: 320px">
-            <img src="images/landing-cards/image2.png" class="card-img-top" alt="Home Services">
-            <div class="card-body">
-                <h4 class="card-title">Health</h4>
-                <p class="card-text">Access reliable healthcare, wellness services
-                    and professional medical assistance.</p>
-                <a href="#" class="btn-solid color">Explore Services</a>
-            </div>
-        </section>
-
-
-
-
-
-
-
-
-
-
-        <!-- CARD 3 -->
-
-        <section class="card" style="max-width: 320px">
-            <img src="images/landing-cards/image3.png" class="card-img-top" alt="Home Services">
-            <div class="card-body">
-                <h4 class="card-title">Bills & Top-ups</h4>
-                <p class="card-text">Pay your electricity, gas, and internet bills, and recharge your mobile instantly
-                    and hassle-free..</p>
-                <a href="#" class="btn-solid color">Explore Services</a>
-            </div>
-        </section>
-
-
-
-
-
-
-
-
-
-
-
-
-        <!-- CARD 4 -->
-
-        <section class="card" style="max-width: 320px">
-            <img src="images/landing-cards/image.png" class="card-img-top" alt="Home Services">
-            <div class="card-body">
-                <h4 class="card-title">Education</h4>
-                <p class="card-text">Discover experienced tutors, online classes, & flexible learning opportunities to
-                    help students succeed.</p>
-                <a href="#" class="btn-solid color">Explore Services</a>
-            </div>
-        </section>
-
-
-   
-
-
-
-
-    </div>
-
-    </div>
+        <p class="services-text">
+            Explore our services and find the right professional for your needs.
+        </p>
 
     </section>
 
+
+    <!- ==============================================SERVICES CARDS-->
+
+    <div class="row g-4 cards-all">
+
+        <!-- CARD 1 -->
+        <section class="card" style="max-width: 320px">
+
+            <img src="images/landing-cards/image1.png" class="card-img-top" alt="Home Services">
+
+            <div class="card-body">
+
+                <h4 class="card-title">
+                    Home Service
+                </h4>
+
+                <p class="card-text">
+                    Find trusted professionals for cleaning, plumbing,
+                    electrical work and home maintenance.
+                </p>
+
+                <a href="#" class="btn-solid color">
+                    Explore Services
+                </a>
+
+            </div>
+        </section>
+
+
+        <!-- CARD 2 -->
+        <section class="card" style="max-width: 320px">
+
+            <img src="images/landing-cards/image2.png" class="card-img-top" alt="Home Services">
+
+            <div class="card-body">
+
+                <h4 class="card-title">
+                    Health
+                </h4>
+
+                <p class="card-text">
+                    Access reliable healthcare, wellness services
+                    and professional medical assistance.
+                </p>
+
+                <a href="#" class="btn-solid color">
+                    Explore Services
+                </a>
+
+            </div>
+        </section>
+
+
+        <!-- CARD 3 -->
+        <section class="card" style="max-width: 320px">
+
+            <img src="images/landing-cards/image3.png" class="card-img-top" alt="Home Services">
+
+            <div class="card-body">
+
+                <h4 class="card-title">
+                    Bills & Top-ups
+                </h4>
+
+                <p class="card-text">
+                    Pay your electricity, gas, and internet bills,
+                    and recharge your mobile instantly
+                    and hassle-free..
+                </p>
+
+                <a href="#" class="btn-solid color">
+                    Explore Services
+                </a>
+
+            </div>
+        </section>
+
+
+        <!-- CARD 4 -->
+        <section class="card" style="max-width: 320px">
+
+            <img src="images/landing-cards/image.png" class="card-img-top" alt="Home Services">
+
+            <div class="card-body">
+
+                <h4 class="card-title">
+                    Education
+                </h4>
+
+                <p class="card-text">
+                    Discover experienced tutors, online classes, &
+                    flexible learning opportunities to
+                    help students succeed.
+                </p>
+
+                <a href="#" class="btn-solid color">
+                    Explore Services
+                </a>
+
+            </div>
+        </section>
+
+    </div>
+
+    <!-- PART 1 END -->
+    <!--==============================================PROVIDERS SECTION-->
+
     <br>
     <br>
     <br>
+
     <section class="providers-section py-5" id="providers">
+
         <div class="container">
 
-            <!-- Heading -->
+            <!-- SECTION HEADING -->
             <div class="text-center mb-5">
-                <span class="services-tag">✦ OUR PROVIDERS</span>
+
+                <span class="services-tag">
+                    ✦ OUR PROVIDERS
+                </span>
 
                 <h2 class="providers-title mt-3">
                     Find Trusted <span>Professionals</span>
@@ -290,9 +396,11 @@
                 <p class="providers-text">
                     Connect with skilled and verified service providers.
                 </p>
+
             </div>
 
-            <!-- Filters -->
+
+            <!-- FILTERS -->
             <div class="d-flex justify-content-center align-items-center mb-4 gap-10">
 
                 <select class="form-select provider-filter">
@@ -312,638 +420,1152 @@
             </div>
 
 
-            <!-- Provider Cards -->
+            <!-- PROVIDER CARDS -->
             <section class="provider-cards-1 py-5">
+
                 <div class="container">
-                    <div class="row g-4  justify-content-center">
+
+                    <div class="row g-4 justify-content-center">
+
 
                         <!-- CARD 1 -->
-                        <div class="col-lg-4 col-md-6" style="max-width: 370px ; max-height:850px;">
+                        <div class="col-lg-4 col-md-6" style="max-width: 370px; max-height:850px;">
+
                             <div class="card provider-card h-100">
+
                                 <img src="images/provider-cards/image1.png"
                                     style="min-height: 200px; object-fit: cover;" class="provider-img"
                                     alt="Usman Ahmed">
+
                                 <div class="card-body para">
-                                    <span class="provider-status w-50 fs-5">✓ Verified</span>
-                                    <h4 class="mt-3 ">Usman Ahmed</h4>
-                                    <p class="provider-job">Home Cleaner</p>
+
+                                    <span class="provider-status w-50 fs-5">
+                                        ✓ Verified
+                                    </span>
+
+                                    <h4 class="mt-3">
+                                        Usman Ahmed
+                                    </h4>
+
+                                    <p class="provider-job">
+                                        Home Cleaner
+                                    </p>
+
                                     <p>📍 North Karachi, Johar</p>
+
                                     <p>⭐ 4.7 Rating</p>
-                                    <a href="#" class="btn-solid color w-100 text-center">View Profile</a>
+
+                                    <a href="#" class="btn-solid color w-100 text-center">
+                                        View Profile
+                                    </a>
+
                                 </div>
+
                             </div>
                         </div>
 
 
+                        <!-- CARD 2 -->
+                        <div class="col-lg-4 col-md-6" style="max-width: 370px; max-height:850px;">
 
-
-
-                        <!-- card 2 -->
-
-                        <div class="col-lg-4 col-md-6" style="max-width: 370px ; max-height:850px;">
                             <div class="card provider-card h-100">
+
                                 <img src="images/provider-cards/image2.png"
                                     style="min-height: 200px; object-fit: cover;" class="provider-img"
                                     alt="Usman Ahmed">
+
                                 <div class="card-body para">
-                                    <span class="provider-status w-50 fs-5">✓ Verified</span>
-                                    <h4 class="mt-3 ">Ali Raza</h4>
-                                    <p class="provider-job">- Expert Electrician</p>
+
+                                    <span class="provider-status w-50 fs-5">
+                                        ✓ Verified
+                                    </span>
+
+                                    <h4 class="mt-3">
+                                        Ali Raza
+                                    </h4>
+
+                                    <p class="provider-job">
+                                        - Expert Electrician
+                                    </p>
+
                                     <p>📍Gulshan, Johan</p>
+
                                     <p>⭐ 4.7 Rating</p>
-                                    <a href="#" class="btn-solid color w-100 text-center">View Profile</a>
+
+                                    <a href="#" class="btn-solid color w-100 text-center">
+                                        View Profile
+                                    </a>
 
                                 </div>
+
                             </div>
                         </div>
 
+
                         <!-- CARD 3 -->
-                        <div class="col-lg-4 col-md-6" style="max-width: 370px ; max-height:850px;">
+                        <div class="col-lg-4 col-md-6" style="max-width: 370px; max-height:850px;">
+
                             <div class="card provider-card h-100">
+
                                 <img src="images/provider-cards/image3.png"
                                     style="min-height: 200px; object-fit: cover;" class="provider-img"
                                     alt="Usman Ahmed">
+
                                 <div class="card-body para">
-                                    <span class="provider-status w-50 fs-5">✓ Verified</span>
-                                    <h4 class="mt-3 ">Bilal Ahmed</h4>
-                                    <p class="provider-job">Skilled Carpentern</p>
+
+                                    <span class="provider-status w-50 fs-5">
+                                        ✓ Verified
+                                    </span>
+
+                                    <h4 class="mt-3">
+                                        Bilal Ahmed
+                                    </h4>
+
+                                    <p class="provider-job">
+                                        Skilled Carpentern
+                                    </p>
+
                                     <p>📍 Buffer Zone, Karachi</p>
+
                                     <p>⭐ 4.7 Rating</p>
-                                    <a href="#" class="btn-solid color w-100 text-center">View Profile</a>
+
+                                    <a href="#" class="btn-solid color w-100 text-center">
+                                        View Profile
+                                    </a>
 
                                 </div>
+
                             </div>
                         </div>
 
 
                         <!-- CARD 4 -->
-                        <div class="col-lg-4 col-md-6" style="max-width: 370px ; max-height:850px;">
+                        <div class="col-lg-4 col-md-6" style="max-width: 370px; max-height:850px;">
+
                             <div class="card provider-card h-100">
+
                                 <img src="images/provider-cards/image4.png"
                                     style="min-height: 200px; object-fit: cover;" class="provider-img"
                                     alt="Usman Ahmed">
+
                                 <div class="card-body para">
-                                    <span class="provider-status w-50 fs-5">✓ Verified</span>
-                                    <h4 class="mt-3 ">Hamza Siddiqui</h4>
-                                    <p class="provider-job">Furniture Repair Expert</p>
+
+                                    <span class="provider-status w-50 fs-5">
+                                        ✓ Verified
+                                    </span>
+
+                                    <h4 class="mt-3">
+                                        Hamza Siddiqui
+                                    </h4>
+
+                                    <p class="provider-job">
+                                        Furniture Repair Expert
+                                    </p>
+
                                     <p>📍Johar, Karachi</p>
+
                                     <p>⭐5.0 Rating</p>
-                                    <a href="#" class="btn-solid color w-100 text-center">View Profile</a>
+
+                                    <a href="#" class="btn-solid color w-100 text-center">
+                                        View Profile
+                                    </a>
 
                                 </div>
+
                             </div>
                         </div>
-                        <!-- card 5 -->
 
-                        <div class="col-lg-4 col-md-6" style="max-width: 370px ; max-height:850px;">
+
+                        <!-- CARD 5 -->
+                        <div class="col-lg-4 col-md-6" style="max-width: 370px; max-height:850px;">
+
                             <div class="card provider-card h-100">
+
                                 <img src="images/provider-cards/image5.png"
                                     style="min-height: 200px; object-fit: cover;" class="provider-img"
                                     alt="Usman Ahmed">
+
                                 <div class="card-body para">
-                                    <span class="provider-status w-50 fs-5">✓ Verified</span>
-                                    <h4 class="mt-3 "> Ayesha Noor</h4>
-                                    <p class="provider-job"> Home Tutor</p>
+
+                                    <span class="provider-status w-50 fs-5">
+                                        ✓ Verified
+                                    </span>
+
+                                    <h4 class="mt-3">
+                                        Ayesha Noor
+                                    </h4>
+
+                                    <p class="provider-job">
+                                        Home Tutor
+                                    </p>
+
                                     <p>📍North Karachi, Gulshan</p>
+
                                     <p>⭐4.7 Rating</p>
-                                    <a href="#" class="btn-solid color w-100 text-center">View Profile</a>
+
+                                    <a href="#" class="btn-solid color w-100 text-center">
+                                        View Profile
+                                    </a>
 
                                 </div>
+
                             </div>
                         </div>
-                        <!-- card 6 -->
 
-                        <div class="col-lg-4 col-md-6" style="max-width: 370px ; max-height:850px;">
+
+                        <!-- CARD 6 -->
+                        <div class="col-lg-4 col-md-6" style="max-width: 370px; max-height:850px;">
+
                             <div class="card provider-card h-100">
+
                                 <img src="images/provider-cards/image6.png"
                                     style="min-height: 200px; object-fit: cover;" class="provider-img"
                                     alt="Usman Ahmed">
+
                                 <div class="card-body para">
-                                    <span class="provider-status w-50 fs-5">✓ Verified</span>
-                                    <h4 class="mt-3 ">Dr. Maham Siddiqui</h4>
-                                    <p class="provider-job">General Physician</p>
-                                    <p>📍Gulshan-e-Iqbal, Karachi</p>
-                                    <p>⭐4.7 Rating</p>
-                                    <a href="#" class="btn-solid color w-100 text-center">View Profile</a>
 
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
+                                    <span class="provider-status w-50 fs-5">
+                                        ✓ Verified
+                                    </span>
 
-
-
-
-
-     
-
-            <!------------------- Expert Profile -->
-            <div class="container" id="profile">
-
-                <!----------------------- SECTION HEADING -->
-                <div class="text-center mb-15 mt-5" c>
-                    <span class="services-tag">✦ MEET OUR EXPERTS</span>
-
-                    <h2 class="providers-title mt-3">
-                        Professional <span>Profiles</span>
-                    </h2>
-
-                    <p>Know more about our trusted service providers.</p>
-                </div>
-            </div>
-            <section class="container my-5">
-                <div class="doctor-profile">
-
-                    <!-- LEFT IMAGE -->
-                    <div class="doctor-image">
-                        <img src="./images/image.png" alt="Dr. Maham">
-                    </div>
-
-                    <!-- RIGHT CONTENT -->
-                    <div class="doctor-content">
-
-                        <span class="provider-status">✓ Verified Doctor</span>
-
-                        <h2>Usman Ahmed</h2>
-                        <h5>Professional Home Cleaner</h5>
-
-                        <p>⭐ 4.7 Customer Rating</p>
-
-                        <hr>
-
-                        <p>💼 Experience: 5 Years</p>
-                        <p>💰 Service Charges: Rs. 1500 - 3500</p>
-                        <p>📍 Areas: North Karachi, Johar</p>
-                        <p>🕒 Availability: Monday - Saturday</p>
-
-                        <p>🕒 Availability: Available</p>
-
-                        <a href="#booking" class="btn-solid color w-100 text-center">
-                            Book Appointment →
-                        </a>
-
-                    </div>
-                </div>
-            </section>
-
-
-
-
-
-
-
-            <section class="container py-5 services-section">
-                <div class="text-center mb-4">
-                    <span class="services-tag">✦ WHAT WE OFFER</span>
-                    <h2 class="services-title mt-3">
-                        Cleaning <span>Services</span>
-                    </h2>
-                    <p class="services-text">
-                        Professional cleaning solutions for your home.
-                    </p>
-                </div>
-
-                <div class="row g-4  ">
-
-                    <div class="col-md-4 d-flex justify-content-center ">
-                        <div class="card p-4 h-100">
-                            <h4>🏠 Home Cleaning</h4>
-                            <p>Complete cleaning for a fresh and tidy home.</p>
-                        </div>
-                    </div>
-
-                    <div class="col-md-4 d-flex justify-content-center ">
-                        <div class="card p-4 h-100">
-                            <h4>✨ Deep Cleaning</h4>
-                            <p>Detailed cleaning of every corner of your home.</p>
-                        </div>
-                    </div>
-
-                    <div class="col-md-4 d-flex justify-content-center ">
-                        <div class="card p-4 h-100">
-                            <h4>🍽️ Kitchen Cleaning</h4>
-                            <p>Cleaning kitchen surfaces, cabinets and appliances.</p>
-                        </div>
-                    </div>
-
-                    <div class="col-md-4 d-flex justify-content-center ">
-                        <div class="card p-4 h-100">
-                            <h4>🚿 Bathroom Cleaning</h4>
-                            <p>Fresh and hygienic bathroom cleaning service.</p>
-                        </div>
-                    </div>
-
-                    <div class="col-md-4 d-flex justify-content-center ">
-                        <div class="card p-4 h-100">
-                            <h4>🛏️ Bedroom Cleaning</h4>
-                            <p>Organized and dust-free bedroom spaces.</p>
-                        </div>
-                    </div>
-
-                    <div class="col-md-4 d-flex justify-content-center ">
-                        <div class="card p-4 h-100">
-                            <h4>🪟 Window Cleaning</h4>
-                            <p>Clear and spotless windows for your home.</p>
-                        </div>
-                    </div>
-
-                </div>
-            </section>
-
-
-
-
-            <!-- BOOKING FORM SECTION -->
-            <section class="booking-section py-5" id="booking">
-                <div class="containe ">
-
-                    <div class="text-center mb-5">
-                        <span class="services-tag">✦ BOOK YOUR SERVICE</span>
-                        <h2 class="providers-title mt-3">
-                            Schedule Your <span>Cleaning</span>
-                        </h2>
-                        <p class="providers-text">
-                            Fill in your details and book a trusted home cleaning professional.
-                        </p>
-                    </div>
-
-                    <div class="row justify-content-center">
-                        <div class="col-lg-9">
-
-                            <div class="booking-card">
-
-                                <div class="booking-header">
-                                    <h4> <i class="fa-solid fa-calendar-check"></i>
-                                        Booking Details
+                                    <h4 class="mt-3">
+                                        Dr. Maham Siddiqui
                                     </h4>
-                                    <p>Complete the form below to confirm your service.</p>
+
+                                    <p class="provider-job">
+                                        General Physician
+                                    </p>
+
+                                    <p>📍Gulshan-e-Iqbal, Karachi</p>
+
+                                    <p>⭐4.7 Rating</p>
+
+                                    <a href="#" class="btn-solid color w-100 text-center">
+                                        View Profile
+                                    </a>
+
                                 </div>
 
-                                <form>
-
-                                    <div class="row g-4 ">
-
-                                        <!-- NAME -->
-                                        <div class="col-md-6 ">
-                                            <label class="form-label">Full Name</label>
-                                            <input type="text" class="form-control" placeholder="Enter your full name">
-                                        </div>
-
-                                        <!-- PHONE -->
-                                        <div class="col-md-6 ">
-                                            <label class="form-label">Phone Number</label>
-                                            <input type="tel" class="form-control" placeholder="03XX XXXXXXX">
-                                        </div>
-
-                                        <!-- SERVICE -->
-                                        <div class="col-md-6">
-                                            <label class="form-label">Select Service</label>
-                                            <select class="form-select">
-                                                <option selected disabled>Choose a service</option>
-                                                <option>Home Cleaning</option>
-                                                <option>Deep Cleaning</option>
-                                                <option>Kitchen Cleaning</option>
-                                                <option>Bathroom Cleaning</option>
-                                            </select>
-                                        </div>
-
-                                        <!-- PROVIDER -->
-                                        <div class="col-md-6">
-                                            <label class="form-label">Select Provider</label>
-                                            <select class="form-select">
-                                                <option selected disabled>Choose provider</option>
-                                                <option>Usman Ahmed</option>
-                                                <option>Ali Raza</option>
-                                                <option>Ahmed Khan</option>
-                                            </select>
-                                        </div>
-
-                                        <!-- DATE -->
-                                        <div class="col-md-6">
-                                            <label class="form-label">Booking Date</label>
-                                            <input type="date" class="form-control">
-                                        </div>
-
-                                        <!-- TIME -->
-                                        <div class="col-md-6">
-                                            <label class="form-label">Preferred Time</label>
-                                            <select class="form-select">
-                                                <option selected disabled>Select time</option>
-                                                <option>09:00 AM - 11:00 AM</option>
-                                                <option>12:00 PM - 02:00 PM</option>
-                                                <option>03:00 PM - 05:00 PM</option>
-                                            </select>
-                                        </div>
-
-                                        <!-- ADDRESS -->
-                                        <div class="col-12">
-                                            <label class="form-label">Complete Address</label>
-                                            <input type="text" class="form-control"
-                                                placeholder="Enter your home address">
-                                        </div>
-
-                                        <!-- MESSAGE -->
-                                        <div class="col-12">
-                                            <label class="form-label">Additional Instructions</label>
-                                            <textarea class="form-control" rows="3"
-                                                placeholder="Any special instructions?"></textarea>
-                                        </div>
-
-                                        <!-- BUTTON -->
-                                        <div class="col-12">
-                                            <button type="submit" class="booking-btn w-100">
-                                                Confirm Booking <i class="fa-solid fa-arrow-right ms-2"></i>
-                                            </button>
-                                        </div>
-
-                                    </div>
-
-                                </form>
                             </div>
-
                         </div>
 
 
-                        </form>
                     </div>
                 </div>
+
+            </section>
+
         </div>
+
+    </section>
+
+    <!-- PART 2 END -->
+    <!-- ==================== ================== EXPERT PROFILE SECTION -->
+
+    <div class="container" id="profile">
+
+        <!-- SECTION HEADING -->
+        <div class="text-center mb-15 mt-5">
+
+            <span class="services-tag">
+                ✦ MEET OUR EXPERTS
+            </span>
+
+            <h2 class="providers-title mt-3">
+                Professional <span>Profiles</span>
+            </h2>
+
+            <p>
+                Know more about our trusted service providers.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- DOCTOR / PROVIDER PROFILE -->
+
+    <section class="container my-5">
+
+        <div class="doctor-profile">
+
+            <!-- LEFT IMAGE -->
+            <div class="doctor-image">
+
+                <img src="./images/image.png" alt="Dr. Maham">
+
+            </div>
+
+
+            <!-- RIGHT CONTENT -->
+            <div class="doctor-content">
+
+                <span class="provider-status">
+                    ✓ Verified Doctor
+                </span>
+
+                <h2>Usman Ahmed</h2>
+
+                <h5>Professional Home Cleaner</h5>
+
+                <p>⭐ 4.7 Customer Rating</p>
+
+                <hr>
+
+                <p>💼 Experience: 5 Years</p>
+
+                <p>💰 Service Charges: Rs. 1500 - 3500</p>
+
+                <p>📍 Areas: North Karachi, Johar</p>
+
+                <p>🕒 Availability: Monday - Saturday</p>
+
+                <p>🕒 Availability: Available</p>
+
+                <a href="#booking" class="btn-solid color w-100 text-center">
+                    Book Appointment →
+                </a>
+
+            </div>
+
+        </div>
+
     </section>
 
 
-    <!-- ------------------MY BOOKING -->
+    <!-- ======================================== CLEANING SERVICES SECTION  -->
+
+    <section class="container py-5 services-section">
+
+        <!-- SECTION HEADING -->
+        <div class="text-center mb-4">
+
+            <span class="services-tag">
+                ✦ WHAT WE OFFER
+            </span>
+
+            <h2 class="services-title mt-3">
+                Cleaning <span>Services</span>
+            </h2>
+
+            <p class="services-text">
+                Professional cleaning solutions for your home.
+            </p>
+
+        </div>
 
 
-    <!-- PAGE HEADER -->
+        <!-- CLEANING SERVICE CARDS -->
+        <div class="row g-4">
+
+
+            <!-- CARD 1 -->
+            <div class="col-md-4 d-flex justify-content-center">
+
+                <div class="card p-4 h-100">
+
+                    <h4>🏠 Home Cleaning</h4>
+
+                    <p>
+                        Complete cleaning for a fresh and tidy home.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 2 -->
+            <div class="col-md-4 d-flex justify-content-center">
+
+                <div class="card p-4 h-100">
+
+                    <h4>✨ Deep Cleaning</h4>
+
+                    <p>
+                        Detailed cleaning of every corner of your home.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 3 -->
+            <div class="col-md-4 d-flex justify-content-center">
+
+                <div class="card p-4 h-100">
+
+                    <h4>🍽️ Kitchen Cleaning</h4>
+
+                    <p>
+                        Cleaning kitchen surfaces, cabinets and appliances.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 4 -->
+            <div class="col-md-4 d-flex justify-content-center">
+
+                <div class="card p-4 h-100">
+
+                    <h4>🚿 Bathroom Cleaning</h4>
+
+                    <p>
+                        Fresh and hygienic bathroom cleaning service.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 5 -->
+            <div class="col-md-4 d-flex justify-content-center">
+
+                <div class="card p-4 h-100">
+
+                    <h4>🛏️ Bedroom Cleaning</h4>
+
+                    <p>
+                        Organized and dust-free bedroom spaces.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 6 -->
+            <div class="col-md-4 d-flex justify-content-center">
+
+                <div class="card p-4 h-100">
+
+                    <h4>🪟 Window Cleaning</h4>
+
+                    <p>
+                        Clear and spotless windows for your home.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- ========================================  BOOKING FORM SECTION -->
+
+    <section class="booking-section py-5" id="booking">
+
+        <div class="containe">
+
+            <!-- SECTION HEADING -->
+            <div class="text-center mb-5">
+
+                <span class="services-tag">
+                    ✦ BOOK YOUR SERVICE
+                </span>
+
+                <h2 class="providers-title mt-3">
+                    Schedule Your <span>Cleaning</span>
+                </h2>
+
+                <p class="providers-text">
+                    Fill in your details and book a trusted home cleaning professional.
+                </p>
+
+            </div>
+
+
+            <!-- BOOKING FORM CARD -->
+            <div class="row justify-content-center">
+
+                <div class="col-lg-9">
+
+                    <div class="booking-card">
+
+                        <!-- FORM HEADER -->
+                        <div class="booking-header">
+
+                            <h4>
+                                <i class="fa-solid fa-calendar-check"></i>
+                                Booking Details
+                            </h4>
+
+                            <p>
+                                Complete the form below to confirm your service.
+                            </p>
+
+                        </div>
+
+
+                        <!-- BOOKING FORM -->
+                        <form>
+
+                            <div class="row g-4">
+
+
+                                <!-- NAME -->
+                                <div class="col-md-6">
+
+                                    <label class="form-label">
+                                        Full Name
+                                    </label>
+
+                                    <input type="text" class="form-control" placeholder="Enter your full name">
+
+                                </div>
+
+
+                                <!-- PHONE -->
+                                <div class="col-md-6">
+
+                                    <label class="form-label">
+                                        Phone Number
+                                    </label>
+
+                                    <input type="tel" class="form-control" placeholder="03XX XXXXXXX">
+
+                                </div>
+
+
+                                <!-- SERVICE -->
+                                <div class="col-md-6">
+
+                                    <label class="form-label">
+                                        Select Service
+                                    </label>
+
+                                    <select class="form-select">
+
+                                        <option selected disabled>
+                                            Choose a service
+                                        </option>
+
+                                        <option>Home Cleaning</option>
+                                        <option>Deep Cleaning</option>
+                                        <option>Kitchen Cleaning</option>
+                                        <option>Bathroom Cleaning</option>
+
+                                    </select>
+
+                                </div>
+
+
+                                <!-- PROVIDER -->
+                                <div class="col-md-6">
+
+                                    <label class="form-label">
+                                        Select Provider
+                                    </label>
+
+                                    <select class="form-select">
+
+                                        <option selected disabled>
+                                            Choose provider
+                                        </option>
+
+                                        <option>Usman Ahmed</option>
+                                        <option>Ali Raza</option>
+                                        <option>Ahmed Khan</option>
+
+                                    </select>
+
+                                </div>
+
+
+                                <!-- DATE -->
+                                <div class="col-md-6">
+
+                                    <label class="form-label">
+                                        Booking Date
+                                    </label>
+
+                                    <input type="date" class="form-control">
+
+                                </div>
+
+
+                                <!-- TIME -->
+                                <div class="col-md-6">
+
+                                    <label class="form-label">
+                                        Preferred Time
+                                    </label>
+
+                                    <select class="form-select">
+
+                                        <option selected disabled>
+                                            Select time
+                                        </option>
+
+                                        <option>09:00 AM - 11:00 AM</option>
+                                        <option>12:00 PM - 02:00 PM</option>
+                                        <option>03:00 PM - 05:00 PM</option>
+
+                                    </select>
+
+                                </div>
+
+
+                                <!-- ADDRESS -->
+                                <div class="col-12">
+
+                                    <label class="form-label">
+                                        Complete Address
+                                    </label>
+
+                                    <input type="text" class="form-control" placeholder="Enter your home address">
+
+                                </div>
+
+
+                                <!-- MESSAGE -->
+                                <div class="col-12">
+
+                                    <label class="form-label">
+                                        Additional Instructions
+                                    </label>
+
+                                    <textarea class="form-control" rows="3"
+                                        placeholder="Any special instructions?"></textarea>
+
+                                </div>
+
+
+                                <!-- SUBMIT BUTTON -->
+                                <div class="col-12">
+
+                                    <button type="submit" class="booking-btn w-100">
+
+                                        Confirm Booking
+                                        <i class="fa-solid fa-arrow-right ms-2"></i>
+
+                                    </button>
+
+                                </div>
+
+
+                            </div>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PART 3 END -->
+    <!-- ========================================  MY BOOKINGS SECTION -->
+
     <section class="booking-page" id="My Bookings">
 
         <div class="container">
 
+            <!-- PAGE HEADER -->
             <div class="booking-top">
+
                 <div>
-                    <span class="booking-tag">✦ YOUR ACTIVITY</span>
-                    <h1>My <span>Bookings</span></h1>
-                    <p>Keep track of your services and manage your appointments.</p>
+
+                    <span class="booking-tag">
+                        ✦ YOUR ACTIVITY
+                    </span>
+
+                    <h1>
+                        My <span>Bookings</span>
+                    </h1>
+
+                    <p>
+                        Keep track of your services and manage your appointments.
+                    </p>
+
                 </div>
 
                 <a href="index.html#booking" class="new-booking-btn">
+
                     <i class="fa-solid fa-plus"></i>
                     New Booking
+
                 </a>
+
             </div>
 
 
-            <!-- SUMMARY -->
+            <!-- ======================================== SUMMARY CARDS  -->
+
             <div class="summary-row">
 
+
+                <!-- TOTAL BOOKINGS -->
                 <div class="summary-card">
+
                     <div class="summary-icon">
+
                         <i class="fa-solid fa-calendar-check"></i>
+
                     </div>
+
                     <div>
+
                         <p>Total Bookings</p>
+
                         <h3>03</h3>
+
                         <small>All your service requests</small>
+
                     </div>
+
                 </div>
 
+
+                <!-- UPCOMING BOOKINGS -->
                 <div class="summary-card">
+
                     <div class="summary-icon">
+
                         <i class="fa-regular fa-clock"></i>
+
                     </div>
+
                     <div>
+
                         <p>Upcoming</p>
+
                         <h3>01</h3>
+
                         <small>Scheduled appointments</small>
+
                     </div>
+
                 </div>
 
+
+                <!-- COMPLETED BOOKINGS -->
                 <div class="summary-card">
+
                     <div class="summary-icon">
+
                         <i class="fa-solid fa-circle-check"></i>
+
                     </div>
+
                     <div>
+
                         <p>Completed</p>
+
                         <h3>02</h3>
+
                         <small>Successfully completed</small>
+
                     </div>
+
                 </div>
+
+
+                <!-- CONFIRMED BOOKINGS -->
                 <div class="col-md-3">
+
                     <div class="summary-card">
+
                         <div class="summary-icon">
+
                             <i class="fa-solid fa-calendar-check"></i>
+
                         </div>
+
                         <div>
+
                             <p>Confirmed</p>
+
                             <h3>01</h3>
+
                             <small>Approved bookings</small>
+
                         </div>
+
                     </div>
+
                 </div>
+
             </div>
 
 
+            <!-- ======================================== RECENT BOOKINGS  -->
 
-            <!-- BOOKINGS HEADING -->
             <section class="recent-bookings py-5">
+
                 <div class="container">
 
+                    <!-- SECTION HEADING -->
                     <div class="recent-heading mb-4">
-                        <span class="services-tag">✦ BOOKING HISTORY</span>
-                        <h2 class="mt-3">Your Recent <span>Bookings</span></h2>
-                        <p>Keep track of your service requests and appointments.</p>
+
+                        <span class="services-tag">
+                            ✦ BOOKING HISTORY
+                        </span>
+
+                        <h2 class="mt-3">
+                            Your Recent <span>Bookings</span>
+                        </h2>
+
+                        <p>
+                            Keep track of your service requests and appointments.
+                        </p>
+
                     </div>
 
+
+                    <!-- BOOKING CARDS -->
                     <div class="row g-4">
+
 
                         <!-- CARD 1 -->
                         <div class="col-md-6">
+
                             <div class="recent-card">
 
                                 <div class="recent-card-top">
+
                                     <div>
-                                        <span class="booking-label">BOOKING #SH101</span>
+
+                                        <span class="booking-label">
+                                            BOOKING #SH101
+                                        </span>
+
                                         <h4>Home Cleaning</h4>
+
                                     </div>
-                                    <span class="booking-status confirmed">Confirmed</span>
+
+                                    <span class="booking-status confirmed">
+                                        Confirmed
+                                    </span>
+
                                 </div>
 
                                 <hr>
 
+                                <!-- BOOKING DETAILS -->
                                 <div class="booking-details">
-                                    <p><i class="fa-solid fa-user"></i>
+
+                                    <p>
+                                        <i class="fa-solid fa-user"></i>
                                         <span>Provider:</span> Usman Ahmed
                                     </p>
-                                    <p><i class="fa-solid fa-calendar"></i>
+
+                                    <p>
+                                        <i class="fa-solid fa-calendar"></i>
                                         <span>Date:</span> 15 December 2026
                                     </p>
-                                    <p><i class="fa-solid fa-clock"></i>
+
+                                    <p>
+                                        <i class="fa-solid fa-clock"></i>
                                         <span>Time:</span> 10:00 AM
                                     </p>
-                                    <p><i class="fa-solid fa-location-dot"></i>
+
+                                    <p>
+                                        <i class="fa-solid fa-location-dot"></i>
                                         <span>Area:</span> North Karachi
                                     </p>
+
                                 </div>
 
+                                <!-- CARD BOTTOM -->
                                 <div class="recent-card-bottom">
+
                                     <strong>Rs. 1,500</strong>
-                                    <a href="#">View Details <i class="fa-solid fa-arrow-right"></i></a>
+
+                                    <a href="#">
+                                        View Details
+                                        <i class="fa-solid fa-arrow-right"></i>
+                                    </a>
+
                                 </div>
 
                             </div>
+
                         </div>
+
 
                         <!-- CARD 2 -->
                         <div class="col-md-6">
+
                             <div class="recent-card">
 
                                 <div class="recent-card-top">
+
                                     <div>
-                                        <span class="booking-label">BOOKING #SH102</span>
+
+                                        <span class="booking-label">
+                                            BOOKING #SH102
+                                        </span>
+
                                         <h4>Electrical Repair</h4>
+
                                     </div>
-                                    <span class="booking-status pending">Pending</span>
+
+                                    <span class="booking-status pending">
+                                        Pending
+                                    </span>
+
                                 </div>
 
                                 <hr>
 
+                                <!-- BOOKING DETAILS -->
                                 <div class="booking-details">
-                                    <p><i class="fa-solid fa-user"></i>
+
+                                    <p>
+                                        <i class="fa-solid fa-user"></i>
                                         <span>Provider:</span> Ali Raza
                                     </p>
-                                    <p><i class="fa-solid fa-calendar"></i>
+
+                                    <p>
+                                        <i class="fa-solid fa-calendar"></i>
                                         <span>Date:</span> 18 December 2026
                                     </p>
-                                    <p><i class="fa-solid fa-clock"></i>
+
+                                    <p>
+                                        <i class="fa-solid fa-clock"></i>
                                         <span>Time:</span> 02:00 PM
                                     </p>
-                                    <p><i class="fa-solid fa-location-dot"></i>
+
+                                    <p>
+                                        <i class="fa-solid fa-location-dot"></i>
                                         <span>Area:</span> Gulshan
                                     </p>
+
                                 </div>
 
+                                <!-- CARD BOTTOM -->
                                 <div class="recent-card-bottom">
+
                                     <strong>Rs. 2,000</strong>
-                                    <a href="#">View Details <i class="fa-solid fa-arrow-right"></i></a>
+
+                                    <a href="#">
+                                        View Details
+                                        <i class="fa-solid fa-arrow-right"></i>
+                                    </a>
+
                                 </div>
 
                             </div>
+
                         </div>
+
 
                         <!-- CARD 3 -->
                         <div class="col-md-6">
+
                             <div class="recent-card">
 
                                 <div class="recent-card-top">
+
                                     <div>
-                                        <span class="booking-label">BOOKING #SH103</span>
+
+                                        <span class="booking-label">
+                                            BOOKING #SH103
+                                        </span>
+
                                         <h4>Plumbing Service</h4>
+
                                     </div>
-                                    <span class="booking-status completed">Completed</span>
+
+                                    <span class="booking-status completed">
+                                        Completed
+                                    </span>
+
                                 </div>
 
                                 <hr>
 
+                                <!-- BOOKING DETAILS -->
                                 <div class="booking-details">
-                                    <p><i class="fa-solid fa-user"></i>
+
+                                    <p>
+                                        <i class="fa-solid fa-user"></i>
                                         <span>Provider:</span> Ahmed Khan
                                     </p>
-                                    <p><i class="fa-solid fa-calendar"></i>
+
+                                    <p>
+                                        <i class="fa-solid fa-calendar"></i>
                                         <span>Date:</span> 10 December 2026
                                     </p>
-                                    <p><i class="fa-solid fa-clock"></i>
+
+                                    <p>
+                                        <i class="fa-solid fa-clock"></i>
                                         <span>Time:</span> 11:30 AM
                                     </p>
-                                    <p><i class="fa-solid fa-location-dot"></i>
+
+                                    <p>
+                                        <i class="fa-solid fa-location-dot"></i>
                                         <span>Area:</span> Johar
                                     </p>
+
                                 </div>
 
+                                <!-- CARD BOTTOM -->
                                 <div class="recent-card-bottom">
+
                                     <strong>Rs. 1,200</strong>
-                                    <a href="#">View Details <i class="fa-solid fa-arrow-right"></i></a>
+
+                                    <a href="#">
+                                        View Details
+                                        <i class="fa-solid fa-arrow-right"></i>
+                                    </a>
+
                                 </div>
 
                             </div>
+
                         </div>
+
 
                         <!-- CARD 4 -->
                         <div class="col-md-6">
+
                             <div class="recent-card">
 
                                 <div class="recent-card-top">
+
                                     <div>
-                                        <span class="booking-label">BOOKING #SH104</span>
+
+                                        <span class="booking-label">
+                                            BOOKING #SH104
+                                        </span>
+
                                         <h4>Home Tutoring</h4>
+
                                     </div>
-                                    <span class="booking-status completed">Completed</span>
+
+                                    <span class="booking-status completed">
+                                        Completed
+                                    </span>
+
                                 </div>
 
                                 <hr>
 
+                                <!-- BOOKING DETAILS -->
                                 <div class="booking-details">
-                                    <p><i class="fa-solid fa-user"></i>
+
+                                    <p>
+                                        <i class="fa-solid fa-user"></i>
                                         <span>Provider:</span> Ayesha Noor
                                     </p>
-                                    <p><i class="fa-solid fa-calendar"></i>
+
+                                    <p>
+                                        <i class="fa-solid fa-calendar"></i>
                                         <span>Date:</span> 05 December 2026
                                     </p>
-                                    <p><i class="fa-solid fa-clock"></i>
+
+                                    <p>
+                                        <i class="fa-solid fa-clock"></i>
                                         <span>Time:</span> 04:00 PM
                                     </p>
-                                    <p><i class="fa-solid fa-location-dot"></i>
+
+                                    <p>
+                                        <i class="fa-solid fa-location-dot"></i>
                                         <span>Area:</span> North Karachi
                                     </p>
+
                                 </div>
 
+                                <!-- CARD BOTTOM -->
                                 <div class="recent-card-bottom">
+
                                     <strong>Rs. 2,500</strong>
-                                    <a href="#">View Details <i class="fa-solid fa-arrow-right"></i></a>
+
+                                    <a href="#">
+                                        View Details
+                                        <i class="fa-solid fa-arrow-right"></i>
+                                    </a>
+
                                 </div>
 
                             </div>
+
                         </div>
 
+
                     </div>
+
                 </div>
+
             </section>
 
 
-        </div> 
-    </section> 
+        </div>
+
+    </section>
+
+
+    <!-- ==================== FOOTER ==================== -->
+
     <footer class="footer">
+
         <div class="container">
+
             <div class="row align-items-center text-center gy-2">
 
+
+                <!-- FOOTER LOGO -->
                 <div class="col-md-4">
-                    <h5 class="mb-1">Sahulat<span>Pak</span></h5>
-                    <small>Making your life easier.</small>
+
+                    <h5 class="mb-1">
+                        Sahulat<span>Pak</span>
+                    </h5>
+
+                    <small>
+                        Making your life easier.
+                    </small>
+
                 </div>
 
+
+                <!-- FOOTER LINKS -->
                 <div class="col-md-4">
+
                     <a href="#">Home</a>
+
                     <a href="#">Services</a>
+
                     <a href="#">About</a>
+
                     <a href="#">Contact</a>
+
                 </div>
 
+
+                <!-- COPYRIGHT -->
                 <div class="col-md-4">
-                    <small>© 2026 SahulatPak. All Rights Reserved.</small>
-                </div>
 
+                    <small>
+                        © 2026 SahulatPak. All Rights Reserved.
+                    </small>
+
+                </div>
             </div>
         </div>
     </footer>
 
-   
-
-
+    <!-- ======================================== BOOTSTRAP JAVASCRIPT-->
 
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
         crossorigin="anonymous"></script>
+
 </body>
 
 </html>
